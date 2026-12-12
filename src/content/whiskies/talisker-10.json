@@ -11,8 +11,6 @@
   "cask": [
     "アメリカンオーク"
   ],
-  "priceYen": 4800,
-  "priceAsOf": "2026-08",
   "priceSource": "editorial",
   "availability": "common",
   "rating": 87,
@@ -26,9 +24,29 @@
     "complex": 4,
     "body": 4
   },
-  "notes": "黒胡椒のような刺激と潮の香り。スカイ島の海を思わせる。",
-  "recommendedFor": [
-    "ストレート",
-    "ハイボール"
-  ]
+  "notes": "日本のブランド公式は、ピート由来の煙の香り、柑橘やドライフルーツの甘み、余韻の胡椒を思わせる刺激を挙げています。実飲評価ではありません。",
+  "recommendedFor": [],
+  "officialSourceUrl": "https://talisker-online.jp/lineup/y10.php",
+  "verifiedGuide": {
+    "heading": "通常の10年と2023年特別版をラベルで区別する",
+    "paragraphs": [
+      "通常のタリスカー10年はスカイ島のシングルモルトです。日本のブランド公式では45.8%、英国のメーカー公式では700ml、アメリカンオーク樽で最低10年間熟成と確認できます。アメリカンオークは木材の種類を示すため、この説明だけで全量をバーボンの空き樽と断定することはできません。",
+      "2023年のスペシャルリリースは別製品です。メーカーのセット商品説明では通常の10年が45.8%、特別版が59.7%で、特別版にはルビー、ホワイト、トウニーのポートワイン樽による仕上げが記載されています。通常版の樽仕様と混同しないよう、製品名と度数を照合してください。",
+      "仕様は2026年12月12日に公式情報で確認しました。日本での現行価格は未確認です。掲載の数値評価・風味スコアは既存の編集部推定であり、メーカーによる採点や実飲結果ではありません。"
+    ],
+    "sources": [
+      {
+        "label": "タリスカー10年（日本ブランド公式）",
+        "url": "https://talisker-online.jp/lineup/y10.php"
+      },
+      {
+        "label": "Talisker 10 Year Old（英国メーカー公式）",
+        "url": "https://www.malts.com/en-gb/products/talisker-10-year-old"
+      },
+      {
+        "label": "通常10年と2023年特別版の仕様（メーカー公式）",
+        "url": "https://www.malts.com/en/products/talisker-special-release-2023-talisker-10-year-old-2x70cl"
+      }
+    ]
+  }
 }

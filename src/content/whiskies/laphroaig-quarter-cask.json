@@ -6,13 +6,11 @@
   "country": "scotland",
   "region": "islay",
   "type": "single-malt",
-  "abv": 48.0,
+  "abv": 48,
   "cask": [
-    "アメリカンオーク"
+    "バーボン樽",
+    "アメリカンオーク製クォーターカスク"
   ],
-  "priceYen": 5500,
-  "priceAsOf": "2026-08",
-  "priceSource": "editorial",
   "availability": "common",
   "rating": 87,
   "flavor": {
@@ -25,9 +23,28 @@
     "complex": 4,
     "body": 4
   },
-  "notes": "小樽で熟成させ樽との接触を増やした濃厚な仕上がり。",
+  "notes": "メーカー公式では、バーボン樽で熟成した原酒をアメリカンオーク製の小型樽でさらに熟成させる。香味の説明は公式テイスティングノートに基づき、ピートの煙、穏やかな甘み、ココナッツやバナナの香りを挙げる。",
   "recommendedFor": [
     "ストレート",
     "ロック"
-  ]
+  ],
+  "officialSourceUrl": "https://www.laphroaig.com/whiskies/laphroaig-quarter-cask-single-malt-scotch-whisky",
+  "verifiedGuide": {
+    "heading": "10年との違い：小樽による二段熟成",
+    "paragraphs": [
+      "クォーターカスクの特徴は熟成年数ではなく、バーボン樽に続いて容量の小さいアメリカンオーク樽を使う製法にある。小型樽は原酒が木材に触れる割合を増やす。メーカーはこの製法による煙と甘みの組み合わせを説明している。",
+      "海外メーカー公式のクォーターカスクは700ml・48%。サントリーの国内商品情報にあるラフロイグ10年は750ml・43%、税別希望小売価格7,410円。別商品・別容量の仕様であり、この価格をクォーターカスクに転用できない。",
+      "クォーターカスクの国内向けの希望小売価格は未確認。国内販売品の容量・度数・流通経路も個別表示で確認する必要がある。公式情報と編集上の評価は区別して読む。"
+    ],
+    "sources": [
+      {
+        "label": "Laphroaig公式：Quarter Caskの仕様・製法",
+        "url": "https://www.laphroaig.com/whiskies/laphroaig-quarter-cask-single-malt-scotch-whisky"
+      },
+      {
+        "label": "サントリー公式：ラフロイグ10年750ml",
+        "url": "https://products.suntory.co.jp/d/5010019640253/"
+      }
+    ]
+  }
 }

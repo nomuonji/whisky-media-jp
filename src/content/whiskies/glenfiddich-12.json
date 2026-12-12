@@ -7,13 +7,11 @@
   "region": "speyside",
   "type": "single-malt",
   "age": 12,
-  "abv": 40.0,
+  "abv": 40,
   "cask": [
-    "アメリカンオーク",
-    "スパニッシュオーク"
+    "バーボン樽",
+    "オロロソシェリー樽"
   ],
-  "priceYen": 3500,
-  "priceAsOf": "2026-08",
   "priceSource": "editorial",
   "availability": "common",
   "rating": 83,
@@ -27,11 +25,31 @@
     "complex": 2,
     "body": 2
   },
-  "notes": "洋梨と蜂蜜のわかりやすい甘み。シングルモルト入門の定番。",
-  "recommendedFor": [
-    "ストレート",
-    "ロック",
-    "ハイボール"
-  ],
-  "affiliateId": "glenfiddich-12"
+  "notes": "米国メーカー公式のテイスティングノートでは、洋梨を思わせる果実香、甘い果実味、バタースコッチや樽の風味が挙げられています。実飲評価ではありません。",
+  "recommendedFor": [],
+  "affiliateId": "glenfiddich-12",
+  "officialSourceUrl": "https://shop.us.glenfiddich.com/products/glenfiddich-12-year-old",
+  "verifiedGuide": {
+    "heading": "同じ12年表記でも、樽と度数が違う3製品",
+    "paragraphs": [
+      "「12年」だけでは製品を特定できません。通常版（40%）はバーボン樽とオロロソシェリー樽で熟成し、オークの容器で原酒をなじませています。下の2製品は通常版とは別の仕様です。",
+      "American Oak（40%）：使用済みバーボンのアメリカンオーク樽のみで12年熟成。通常版との主な違いは樽の構成で、米国公式の度数は同じです。",
+      "Sherry Cask Finish（43%）：アメリカンオークとヨーロピアンオークのシェリー樽で12年熟成し、最後にアモンティリャード樽で仕上げます。通常版より米国公式の度数が3ポイント高く、仕上げの樽も異なります。",
+      "製品名・度数は2026年12月12日に確認した米国公式情報です。国内流通品と照合する際はラベルの製品名と度数を確認してください。日本での現行希望小売価格や各仕様の流通は未確認です。"
+    ],
+    "sources": [
+      {
+        "label": "Glenfiddich 12 Year Old（米国公式・通常版）",
+        "url": "https://shop.us.glenfiddich.com/products/glenfiddich-12-year-old"
+      },
+      {
+        "label": "Glenfiddich 12 American Oak（米国公式）",
+        "url": "https://shop.us.glenfiddich.com/products/glenfiddich-12-american-oak"
+      },
+      {
+        "label": "Glenfiddich 12 Year Old Sherry Cask Finish（米国公式）",
+        "url": "https://shop.us.glenfiddich.com/products/glenfiddich-12-year-old-sherry-cask-finish"
+      }
+    ]
+  }
 }

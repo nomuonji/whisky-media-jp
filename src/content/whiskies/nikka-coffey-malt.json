@@ -1,12 +1,14 @@
 {
   "name": "ニッカ カフェモルト",
   "nameEn": "Nikka Coffey Malt",
-  "distillery": "ニッカウヰスキー",
+  "distillery": "宮城峡蒸溜所（カフェ式蒸溜機の設置先）",
   "country": "japan",
   "region": "japan",
   "type": "grain",
   "abv": 45,
-  "cask": [],
+  "cask": [
+    "古樽"
+  ],
   "availability": "common",
   "rating": 83,
   "flavor": {
@@ -19,7 +21,7 @@
     "complex": 3,
     "body": 3
   },
-  "notes": "カフェスチル（連続式蒸留機）で造るグレーンウイスキー。バナナやメロンのようなトロピカルな果実味。編集部の風味印象であり、公式評価とは別物。",
+  "notes": "大麦麦芽をカフェ式の連続蒸留機で蒸留。ニッカはグレーンウイスキーに分類しています。日本国内向けは700ml、輸入原酒を一部使用しています。",
   "recommendedFor": [
     "ストレート",
     "ロック",
@@ -27,20 +29,25 @@
   ],
   "officialSourceUrl": "https://www.nikka.com/en/brands/coffey-grain-malt/",
   "verifiedGuide": {
-    "heading": "公式仕様と分類の理由",
+    "heading": "大麦麦芽100%なのに、なぜグレーン？",
     "paragraphs": [
-      "ニッカ公式によると、カフェモルトは100% 大麦麦芽（malted barley）を原料とし、カフェスチル（連続式蒸留機）で蒸留される。45% ABV、700ml（米国向け750ml）。",
-      "ポットスチルではなく連続式蒸留のため、法的にモルトウイスキーではなくグレーンウイスキーと分類される。カフェグレーンとは原料が異なる（グレーンはトウモロコシ主体）。",
-      "日本洋酒酒造組合のジャパニーズウイスキー表示基準を満たさない（過去の輸入原酒使用による）。country=japanは全原酒の日本産保証ではない。"
+      "ニッカ カフェモルトに使う穀物は大麦麦芽だけですが、蒸留に使うのは単式のポットスチルではなく、連続式のカフェスチルです。ニッカはこの製法を理由に、カフェモルトをグレーンウイスキーに分類しています。",
+      "カフェスチルの「カフェ」はコーヒーではなく、考案者の姓（Coffey）です。名前が似ているカフェグレーンにも同じ方式の蒸留機を使います。二つを見分けるなら原料です。カフェモルトは大麦麦芽だけ、カフェグレーンはトウモロコシが中心です。",
+      "国内向けのカフェモルトは700ml、アルコール分45%（JANコード：4904230035725）。ニッカの英語版にある750mlは米国向けの容量です。",
+      "表の「日本」は、この銘柄を探すための地域区分です。アサヒビールは輸入原酒を一部使っていると明記しています。ニッカの説明でも、この商品は日本洋酒酒造組合の「ジャパニーズウイスキー」の表示基準を満たしていません。"
     ],
     "sources": [
       {
-        "label": "Nikka official Coffey Grain & Malt",
-        "url": "https://www.nikka.com/en/brands/coffey-grain-malt/"
+        "label": "ニッカ｜カフェモルトの蒸留機",
+        "url": "https://www.nikka.com/products/grain/coffeymalt/"
       },
       {
-        "label": "Nikka brands taxonomy (Grain Whisky section)",
-        "url": "https://www.nikka.com/en/brands/"
+        "label": "アサヒビール｜国内向けの仕様と原酒",
+        "url": "https://www.asahibeer.co.jp/products/whisky_brandy/nikkagrain/coffeymalt/coffeymalt.html"
+      },
+      {
+        "label": "ニッカ英語版｜原料・分類・表示基準",
+        "url": "https://www.nikka.com/en/brands/coffey-grain-malt/"
       }
     ]
   }

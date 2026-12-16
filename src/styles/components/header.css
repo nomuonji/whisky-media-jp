@@ -88,8 +88,8 @@
   outline-offset: 3px;
 }
 
-/* スマホ：タイトルと検索を1行目、ナビは2行目で横スクロール（折り返さない） */
-@media (max-width: 760px) {
+/* 狭い画面では検索ボタンを画面内に保つ。タイトルと検索を1行目、ナビは2行目で横スクロール（折り返さない） */
+@media (max-width: 52em) {
   .site-header .container {
     flex-wrap: wrap;
     gap: 0 var(--space-md);

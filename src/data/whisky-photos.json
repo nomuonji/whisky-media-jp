@@ -264,17 +264,6 @@
   "thumbWidth": 900
  },
  {
-  "id": "suntory-torys",
-  "image": "/images/whiskies/suntory-torys.jpg",
-  "title": "File:Torys extra.jpg",
-  "license": "CC0",
-  "artist": "Ninosan",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torys_extra.jpg",
-  "width": 1200,
-  "height": 1600,
-  "thumbWidth": 900
- },
- {
   "id": "tullamore-dew",
   "image": "/images/whiskies/tullamore-dew.jpg",
   "title": "File:Tullamore Dew plastic bottle.jpg",

@@ -1,17 +1,12 @@
 {
-  "name": "サントリー トリス",
-  "nameEn": "Suntory Torys Classic",
-  "distillery": "サントリー",
+  "name": "トリスウイスキー",
+  "nameEn": "Suntory Torys Whisky",
+  "distillery": "サントリー（商品概要に蒸溜所の記載なし）",
   "country": "japan",
   "region": "japan",
   "type": "blended",
-  "abv": 37.0,
-  "cask": [
-    "各種"
-  ],
-  "priceYen": 900,
-  "priceAsOf": "2026-08",
-  "priceSource": "editorial",
+  "abv": 37,
+  "cask": [],
   "availability": "common",
   "rating": 73,
   "flavor": {
@@ -24,8 +19,31 @@
     "complex": 1,
     "body": 2
   },
-  "notes": "戦後日本のウイスキー文化を支えた最も手頃な国産ブレンデッド。",
+  "notes": "旧トリス〈クラシック〉。サントリーは2025年の名称変更時に、中味は変更していないと案内しています。",
   "recommendedFor": [
     "ハイボール"
-  ]
+  ],
+  "officialSourceUrl": "https://www.suntory.co.jp/news/article/14938.html",
+  "verifiedGuide": {
+    "heading": "旧クラシックとハイボール缶の区別",
+    "paragraphs": [
+      "サントリーは2025年に「トリス〈クラシック〉」を「トリスウイスキー」へ改称しました。瓶やペットボトルの包装を更新し、名称変更時には中味を変えていないと説明しています。旧名称で探す場合も、現行の商品名を確認できます。",
+      "2025年の製品案内では、トリスウイスキーは37%です。瓶は180mlと700ml、ペットボトルは1.8L、2.7L、4Lが掲載されています。同時発表のハイボール缶はリキュールとして案内され、通常品が7%、〈美味しい濃いめ〉が9%です。缶の度数を瓶の仕様と混同しないようにしてください。",
+      "2015年のクラシック開発記事では、ブレンドの要となったモルトにスパニッシュオーク樽の原酒と白州の原酒を挙げています。これは当時のキーモルトの説明で、全原酒や配合比率を示すものではありません。"
+    ],
+    "sources": [
+      {
+        "label": "サントリー 2025年の製品発表",
+        "url": "https://www.suntory.co.jp/news/article/14938.html"
+      },
+      {
+        "label": "サントリー 名称変更のFAQ",
+        "url": "https://www.suntory.co.jp/customer/faq/007243.html"
+      },
+      {
+        "label": "サントリー クラシック開発史",
+        "url": "https://www.suntory.co.jp/whisky/torys/history/2015/"
+      }
+    ]
+  }
 }
